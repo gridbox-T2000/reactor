@@ -1,2 +1,2 @@
-# reactor
-A simple event-loop library for Linux programs
+# libs
+Some common development libraries for Linux programs.
